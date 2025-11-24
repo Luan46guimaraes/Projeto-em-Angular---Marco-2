@@ -1,0 +1,31 @@
+<div class="login-container">
+  <h2>Login</h2>
+
+  <form [formGroup]="loginForm" (ngSubmit)="entrar()">
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" formControlName="email" placeholder="Digite seu e-mail">
+
+      <div *ngIf="email?.invalid && email?.touched" class="erro">
+        <small *ngIf="email?.hasError('required')">O email é obrigatório.</small>
+        <small *ngIf="email?.hasError('email')">Email inválido.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Senha</label>
+      <input type="password" formControlName="senha" placeholder="Digite sua senha">
+
+      <div *ngIf="senha?.invalid && senha?.touched" class="erro">
+        <small *ngIf="senha?.hasError('required')">A senha é obrigatória.</small>
+        <small *ngIf="senha?.hasError('minlength')">Mínimo de 4 caracteres.</small>
+      </div>
+    </div>
+
+    <button type="submit" [disabled]="loginForm.invalid" class="btn-login">
+      Entrar
+    </button>
+
+  </form>
+</div>

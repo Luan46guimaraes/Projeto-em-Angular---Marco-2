@@ -1,0 +1,28 @@
+<div class="form-container">
+  <h2>Editar Produto</h2>
+
+  <form (ngSubmit)="salvar()">
+
+    <div class="form-group">
+      <label>ID</label>
+      <input type="text" [value]="produto.id" disabled>
+    </div>
+
+    <div class="form-group">
+      <label>Nome</label>
+      <input type="text" [(ngModel)]="produto.nome" name="nome" required>
+    </div>
+
+    <div class="form-group">
+      <label>Preço</label>
+      <input type="number" [(ngModel)]="produto.preco" name="preco" required>
+    </div>
+
+    <button type="submit" class="btn-salvar">Salvar Alterações</button>
+
+    <button routerLink="/produtos" type="button" class="btn-voltar">
+      Voltar
+    </button>
+
+  </form>
+</div>

@@ -1,0 +1,45 @@
+/* ====== HERO (cabeçalho da landing page) ====== */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border-radius: 0 0 25px 25px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.hero h1 span {
+  color: #ffe27a;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ====== Seção de produtos ====== */
+.produtos-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.produtos-section h2 {
+  font-size: 28px;
+  color: #5a2ca0;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* ====== Cards ====== */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}

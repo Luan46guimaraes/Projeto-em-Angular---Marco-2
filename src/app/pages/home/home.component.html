@@ -1,0 +1,16 @@
+<div class="hero">
+  <h1>Bem-vindo à <span>Farmácia Brasil</span></h1>
+  <p>Qualidade, cuidado e os melhores preços para sua saúde.</p>
+</div>
+
+<div class="produtos-section">
+  <h2>Nossos Produtos</h2>
+
+  <div class="cards-container">
+    <app-card-item
+      *ngFor="let p of produtos"
+      [titulo]="p.titulo"
+      [imageUrl]="p.imageUrl">
+    </app-card-item>
+  </div>
+</div>

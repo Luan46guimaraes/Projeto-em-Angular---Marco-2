@@ -1,0 +1,75 @@
+/* Centraliza tudo no meio da tela */
+.login-container {
+  width: 380px;
+  margin: 70px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #5a2ca0;
+  font-weight: bold;
+}
+
+/* Campos */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-top: 5px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #6c2bd9;
+  box-shadow: 0 0 5px rgba(108,43,217,0.3);
+}
+
+/* Botão */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background: #6c2bd9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 10px;
+}
+
+.btn-login:hover {
+  background: #5a23bd;
+}
+
+.btn-login:disabled {
+  background: #b8a3db;
+  cursor: not-allowed;
+}
+
+/* Erros */
+.erro {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}

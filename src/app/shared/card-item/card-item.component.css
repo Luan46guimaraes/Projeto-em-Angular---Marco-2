@@ -1,0 +1,35 @@
+.card {
+  width: 260px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.card-img {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+  background: #fafafa;
+}
+
+.card-title {
+  font-size: 20px;
+  color: #5a2ca0;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.btn-comprar {
+  width: 100%;
+  font-size: 16px;
+  padding: 10px 0;
+  border-radius: 8px;
+}
